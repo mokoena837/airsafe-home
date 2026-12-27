@@ -1,5 +1,5 @@
 {
-  "projectId": " bbbbbbbbb",
+  "projectId": " ",
   "appId": "",
   "apiKey": "",
   "authDomain": "",
@@ -7,6 +7,6 @@
   "storageBucket": "",
   "messagingSenderId": "",
   "measurementId": "",
-  "oAuthClientId": ",
+  "oAuthClientId": 
   "recaptchaSiteKey": ""
 }
