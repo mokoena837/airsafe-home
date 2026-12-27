@@ -1,0 +1,6 @@
+{
+  "name": "AirSafe Home",
+  "description": "Complete whole-home air safety and ventilation engineering suite with interactive room telemetry, architecture blueprint, bill of materials, wiring schematics, firmware and Home Assistant configs, alert setup, and maintenance plan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
